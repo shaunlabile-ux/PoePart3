@@ -36,9 +36,6 @@ It also provides a **menu system** for interacting with stored messages and incl
 
 ---
 
-## 📂 Project Structure
-
----
 
 ## ▶️ How to Run
 1. Open **Apache NetBeans**.
